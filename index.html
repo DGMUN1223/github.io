@@ -209,6 +209,10 @@ main section{border-bottom:none}
 @media (max-width:640px){.hero{min-height:auto}}
 
 .hero{background:#EEF2F7}
+.hero-grid{max-width:var(--max);margin:0 auto;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px}
+.hero-art img{display:block;width:100%;height:auto}
+.hero .hero-grid{padding-left:24px;padding-right:24px}
+@media (max-width:980px){.hero-grid{grid-template-columns:1fr}.hero-art{max-width:560px}}
 </style>
 </head>
 <body>
@@ -250,6 +254,7 @@ main section{border-bottom:none}
         <a class="btn btn-ghost" href="members.html#positions">Join SCSP Lab</a>
       </div>
     </div>
+    <div class="hero-art"><img src="assets/images/hero-illustration.svg" width="532" height="496" alt="Illustration: single cells taken from tissue travel into a mass spectrometer, which reads out the proteome and post-translational modifications (PTMs)."></div>
   </div>
 </div>
 </main>
