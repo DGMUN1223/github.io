@@ -207,6 +207,21 @@ main section{border-bottom:none}
 .site-foot a{color:#fff}
 @media (max-width:860px){.contact-grid{grid-template-columns:1fr}}
 @media (max-width:640px){.hero{min-height:auto}}
+
+/* alternating bands */
+main section{padding:0}
+.band{padding:56px 0;background:#FFFFFF}
+.band.t{background:#EEF2F7}
+.band.page-band{padding:52px 0 40px}
+.band.page-band h1.page-h{margin-bottom:0}
+.band.page-band .overview{margin:28px 0 0}
+.band.page-band .subnav{margin:20px 0 0}
+.band > .wrap > :first-child{margin-top:0}
+.band > .wrap > :last-child{margin-bottom:0}
+.band .grp{margin-top:0}
+.band .goal{margin-top:0}
+.band.t .theme,.band.t .card,.band.t .contact-card{border-color:#DCE3EC}
+@media (max-width:640px){.band{padding:44px 0}.band.page-band{padding:40px 0 32px}}
 </style>
 </head>
 <body>
@@ -237,10 +252,12 @@ main section{border-bottom:none}
 
 <main id="main">
 <section id="facilities">
-  <div class="wrap">
-    <h1 class="page-h">Facilities</h1>
-    <p class="section-intro">Information about our mass spectrometry instruments and laboratory facilities will be added soon.</p>
-  </div>
+<div class="band t page-band"><div class="wrap">
+<h1 class="page-h">Facilities</h1>
+</div></div>
+<div class="band"><div class="wrap">
+<p class="section-intro">Information about our mass spectrometry instruments and laboratory facilities will be added soon.</p>
+</div></div>
 </section>
 </main>
 

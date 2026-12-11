@@ -207,6 +207,21 @@ main section{border-bottom:none}
 .site-foot a{color:#fff}
 @media (max-width:860px){.contact-grid{grid-template-columns:1fr}}
 @media (max-width:640px){.hero{min-height:auto}}
+
+/* alternating bands */
+main section{padding:0}
+.band{padding:56px 0;background:#FFFFFF}
+.band.t{background:#EEF2F7}
+.band.page-band{padding:52px 0 40px}
+.band.page-band h1.page-h{margin-bottom:0}
+.band.page-band .overview{margin:28px 0 0}
+.band.page-band .subnav{margin:20px 0 0}
+.band > .wrap > :first-child{margin-top:0}
+.band > .wrap > :last-child{margin-bottom:0}
+.band .grp{margin-top:0}
+.band .goal{margin-top:0}
+.band.t .theme,.band.t .card,.band.t .contact-card{border-color:#DCE3EC}
+@media (max-width:640px){.band{padding:44px 0}.band.page-band{padding:40px 0 32px}}
 </style>
 </head>
 <body>
@@ -237,14 +252,15 @@ main section{border-bottom:none}
 
 <main id="main">
 <section id="research">
-  <div class="wrap">
-    <h1 class="page-h">Research</h1>
+<div class="band t page-band"><div class="wrap">
+<h1 class="page-h">Research</h1>
     <div class="overview">
       <p>Complex biological processes are driven by the coordinated interactions of individual cells, yet cellular heterogeneity and the molecular mechanisms underlying cell specific functions remain incompletely understood.</p>
       <p>The Single Cell and Spatial Proteomics Laboratory develops next-generation mass spectrometry-based technologies for sensitive, comprehensive, and quantitative proteome profiling at single cell resolution and across spatially resolved biological contexts. Our research focuses on overcoming key analytical challenges in single cell proteomics.</p>
     </div>
-
-    <div class="challenges">
+</div></div>
+<div class="band"><div class="wrap">
+<div class="challenges">
       <h3 class="sub-h">Key challenges in single cell proteomics</h3>
       <div class="ch-grid">
         <div class="ch" style="--c:#3F72B5"><p class="ch-k">Sensitivity &amp; reproducibility</p><p class="ch-t">Limited robustness and proteome coverage across individual cells</p></div>
@@ -253,8 +269,9 @@ main section{border-bottom:none}
         <div class="ch" style="--c:#7E6AA3"><p class="ch-k">Molecular depth</p><p class="ch-t">Limited technologies for studying PTMs and non-canonical events</p></div>
       </div>
     </div>
-
-    <div class="plan">
+</div></div>
+<div class="band t"><div class="wrap">
+<div class="plan">
       <h3 class="sub-h">Research plan</h3>
       <p class="plan-lead">Building a world-leading program in single cell and spatial proteomics for biomedical research</p>
       <div class="plan-top">
@@ -288,12 +305,13 @@ main section{border-bottom:none}
         </ul>
       </div>
     </div>
-
-    <div class="goal">
+</div></div>
+<div class="band"><div class="wrap">
+<div class="goal">
       <strong>Our goal</strong>
       <p>By advancing single cell and spatial proteomics, we aim to uncover novel cancer biology, deepen our understanding of tumor heterogeneity and cancer progression, and improve cancer diagnosis and treatment.</p>
     </div>
-  </div>
+</div></div>
 </section>
 </main>
 

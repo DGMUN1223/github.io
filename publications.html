@@ -207,6 +207,23 @@ main section{border-bottom:none}
 .site-foot a{color:#fff}
 @media (max-width:860px){.contact-grid{grid-template-columns:1fr}}
 @media (max-width:640px){.hero{min-height:auto}}
+
+/* alternating bands */
+main section{padding:0}
+.band{padding:56px 0;background:#FFFFFF}
+.band.t{background:#EEF2F7}
+.band.page-band{padding:52px 0 40px}
+.band.page-band h1.page-h{margin-bottom:0}
+.band.page-band .overview{margin:28px 0 0}
+.band.page-band .subnav{margin:20px 0 0}
+.band > .wrap > :first-child{margin-top:0}
+.band > .wrap > :last-child{margin-bottom:0}
+.band .grp{margin-top:0}
+.band .goal{margin-top:0}
+.band.t .theme,.band.t .card,.band.t .contact-card{border-color:#DCE3EC}
+@media (max-width:640px){.band{padding:44px 0}.band.page-band{padding:40px 0 32px}}
+#publications .band:not(.page-band){padding:32px 0}
+#publications .band .yr{margin-top:0}
 </style>
 </head>
 <body>
@@ -237,10 +254,11 @@ main section{border-bottom:none}
 
 <main id="main">
 <section id="publications">
-  <div class="wrap">
-    <h1 class="page-h">Publications</h1>
-    <h3 class="pub-h">Journal articles</h3>
-<div class="pub-all">
+<div class="band t page-band"><div class="wrap">
+<h1 class="page-h">Publications</h1>
+</div></div>
+<div class="band"><div class="wrap">
+<h3 class="pub-h">Journal articles</h3>
 <h4 class="yr">2026</h4><ul class="plist">
 <li>Kuipers, H., Carlson, D. M., Jessen, E., Abeynayake, A. M., Sample, J. W., Ozmert, E. H., <strong>Mun, D.-G.</strong>, Tomlinson, J. L., Abdelrahman, A. M., Werneburg, N. W., Li, B., Cai, M., Conboy, C. B., Borad, M. J., Truty, M. J., Pandey, A., Ilyas, S. I., Gores, G. J., and Smoot, R. L. The first-in-class SFK &#8216;OFF&#8217; inhibitor NXP900 suppresses YAP signaling and demonstrates tumor growth suppression in cholangiocarcinoma. Clinical Cancer Research. 2026.</li>
 <li>Cruz-Reyes, N., Musheer Aalam, S. M., Nam, D., <strong>Mun, D.-G.</strong>, McCauley, B. M., Hoskin, T., Mangalaparthi, K. K., Arokia Balaya, R. D., Pacheco-Spann, L., Asmann, Y., Jessen, E., Knutson, K. L., Sherman, M. E., Pandey, A., Kannan, N., Degnim, A. C., Winham, S. J., and Radisky, D. C. Global proteomic comparison highlights an extracellular-matrix and basement-membrane program in nonmalignant breast tissue from cancer-free BRCA1/2 carriers. Journal of Translational Medicine. 2026.</li>
@@ -250,6 +268,8 @@ main section{border-bottom:none}
 <li><strong>Mun, D.-G.*</strong>, Nishida, H.*, Bhat, F. A., Pasupuleti, R. R., Delanghe, B., and Pandey, A. Multiplexed quantitation of post-translationally modified peptides in single cells using triggered MS/MS combined with super heavy tandem mass tags. Journal of Proteome Research. 2026. 25, 1184.</li>
 <li><strong>Mun, D.-G.</strong>, Madugundu, A. K., Renuse, S., Nirujogi, R. S., Na, C. H., Kim, M.-S., Saraswat, M., Singh, S., Ramarajan, M. G., Tiwary, S., Cox, J., Prakash, A., Halushka, M. K., Burns, K. H., Kandasamy, R. K., and Pandey, A. A transcriptomic and proteomic map of primary human cell types. Nucleic Acids Research. 2026. 54, gkaf1498.</li>
 </ul>
+</div></div>
+<div class="band t"><div class="wrap">
 <h4 class="yr">2025</h4><ul class="plist">
 <li><strong>Mun, D.-G.*</strong>, Jessen, E.*, Tomlinson, J. K., Carlson, D., Budhraja, R., Alva-Ruiz, R., Abdelrahman, A., Watkins, R., Gregory, L., McCabe, C., Wang, C., Graham, R. P., Woods, K., Golkowski, M., Baker, M., Gores, G. J., Ilyas, S. I., Conboy, C., Larson, E. L., Sample, J. W., Ozmert, E. H., Kandasamy, R. K., Borad, M. J., Roberts, L., Andersen, J., Pandey, A., and Smoot, R. L. Multiomics combined with machine learning defines unique molecular subtypes of cholangiocarcinoma and identifies TNK1 as a therapeutic target. Hepatology. 2025.</li>
 <li><strong>Mun, D.-G.</strong>, Pujari, G. P., Sachdeva, G., Madden, B. J., Charlesworth, M. C., Johnson, K., Archila, L. R., Alexander, M. P., Denic, A., Mullan, A. F., Sharma, V., Larson, N. B., Luehrs, A. C., Rule, A. D., and Pandey, A. Spatial proteomics to discover aging-associated alterations in the renal tubulointerstitium. Clinical Proteomics. 2025. 22, 37.</li>
@@ -258,6 +278,8 @@ main section{border-bottom:none}
 <li>Aalam, S. M. M.*, Varela, A. R.*, Khaderi, A.*, Mondesir, R. J.*, <strong>Mun, D.-G.*</strong>, Ding, A., Lombaert, I. M. A., Coppes, R. P., Emperumal, C. P., Pandey, A., Janus, J. R., and Kannan, N. Establishment of salivary tissue-organoid biorepository: characterizing salivary gland stem/progenitor cells and novel differentiation marker PSMA/FOLH1. npj Regenerative Medicine. 2025, 10, 23.</li>
 <li>Kim, J., <strong>Mun, D.-G.</strong>, Ding, H., Forsberg, E. M., Meyer, S. W., Barsch, A., Pandey, A., and Byeon, S. K. Single cell untargeted lipidomics using liquid chromatography ion mobility-mass spectrometry. Journal of Proteome Research. 2025, 24, 1579.</li>
 </ul>
+</div></div>
+<div class="band"><div class="wrap">
 <h4 class="yr">2024</h4><ul class="plist">
 <li>Xie, X., Truong, T., Huang, S., Johnston, S. M., Hovanski, S., Robinson, A., Webber, K., Lin, H.-J., <strong>Mun, D.-G.</strong>, Pandey, A., and Kelly, R. Multicolumn nanoflow liquid chromatography with accelerated offline gradient generation for robust and sensitive single-cell proteome profiling. Analytical Chemistry. 2024, 96, 10534.</li>
 <li><strong>Mun, D.-G.</strong>, Bhat, F. A., Joshi, N. S., Sandoval, L., Ding, H., Jain, A., Peterson, J. A., Kang, T., Pujari, G. P., Tomlinson, J. L., Budhraja, R., Zenka, R. M., Kannan, N., Kipp, B. R., Dasari, S., Gaspar-Maia, A., Smoot, R. L., Kandasamy, R. K., and Pandey, A. Diversity of PTMs and cell signaling revealed by single cell and single organelle mass spectrometry. Communications Biology. 2024, 7, 884.</li>
@@ -265,6 +287,8 @@ main section{border-bottom:none}
 <li>Jackson, L. E., Tomlinson, J. L., Alva-Ruiz, R., Gregory, L. A., Byeon, S. K., Abdelrahman, A. M., <strong>Mun, D.-G.</strong>, Grant, C. W., Fogarty, Z. C., Wang, C., Roberts, L. R., Graham, R. P., Borad, M. J., Ilyas, S. I., Gores, G. J., Pandey, A., Athreya, A. P., and Smoot, R. L. Metabolome-wide association identifies altered metabolites and metabolic pathways in the serum of patients with cholangiocarcinoma. JHEP Reports. 2024, 6, 101068.</li>
 <li>Bhat, F. A., Mangalaparthi, M., Ding, H., Jain, A., Hsu, J-S., Peterson, J. A., Zenka, R. M., <strong>Mun, D.-G.</strong>, Kandasamy, R. K., and Pandey, A. Exploration of nitrotyrosine-containing proteins and peptides by antibody-based enrichment strategies. Molecular &amp; Cellular Proteomics. 2024, 23, 100733.</li>
 </ul>
+</div></div>
+<div class="band t"><div class="wrap">
 <h4 class="yr">2023</h4><ul class="plist">
 <li>Garapati, K., Ding, H., Charlesworth, C. M., Kim, Y., Zenka, R. M., Saraswat, M., <strong>Mun, D.-G.</strong>, Chavan, S., Shingade, A., Lucien, F., Zhong, J., Kandasamy, R. K., and Pandey, A. sBioSITe enables sensitive identification of the cell surface proteome through direct enrichment of biotinylated peptides. Clinical Proteomics. 2023, 20, 56.</li>
 <li><strong>Mun, D.-G.*</strong>, Joshi, N. S.*, Budhraja, R., Sachdeva, G. S., Kang, T., Bhat, F. A., Ding, H., Madden, B. J., Zhong, J., and Pandey, A. Automated sample preparation workflow for tandem mass tag-based proteomics. Journal of the American Society for Mass Spectrometry. 2023, 34, 2087-2092.</li>
@@ -272,9 +296,13 @@ main section{border-bottom:none}
 <li><strong>Mun, D.-G.</strong>, Budhraja, R., Bhat, F. A., Zenka, R. M., Johnson, K. L., Moghekar, A., and Pandey, A. Four-dimensional proteomics analysis of human cerebrospinal fluid with trapped ion mobility mass spectrometry using PASEF. Proteomics. 2023, 23, e2200507.</li>
 <li>Hyeon, D. Y., Nam, D., Han, Y., Kim, D. K., Kim, G., Kim, D., Bae, J., Back, S., <strong>Mun, D.-G.</strong>, Madar, I. H., Lee, H., Kim, S.-J., Kim, H., Hyun, S., Kim, C. R., Choi, S. A., Kim, Y. R., Jeong, J., Jeon, S., Choo, Y. W., Lee, K. B., Kwon, W., Choi, S., Goo, T., Park, T., Suh, Y.-A., Kim, H., Ku, J.-L., Kim, M.-S., Paek, E., Park, D., Jung, K., Baek, S. H., Jang, J.-Y, Hwang, D., and Lee, S.-W. Proteogenomic landscape of human pancreatic ductal adenocarcinoma in an Asian population reveals tumor cell-enriched and immune-rich subtypes. Nature Cancer. 2023, 4, 290-307.</li>
 </ul>
+</div></div>
+<div class="band"><div class="wrap">
 <h4 class="yr">2022</h4><ul class="plist">
 <li>Conboy, C. B., Yonkus, J. A., Buckarma, E. H., <strong>Mun, D.-G.</strong>, Werneburg, N. W., Watkins, R. D., Alva-Ruiz, R., Guo, Y., Wang, J., O’Brien, D., McCabe, C. E., Jessen, E., Graham, R. P., Buijsman, R. C., Vu, D., Man J., Ilyas, S. I., Truty, M. J., Borad, M., Pandey, A., Gores, G. J., and Smoot, R. L. LCK inhibition downregulates YAP activity and is therapeutic in patient-derived models of cholangiocarcinoma. Journal of Hepatology. 2022, 78, 142-152.</li>
 </ul>
+</div></div>
+<div class="band t"><div class="wrap">
 <h4 class="yr">2021</h4><ul class="plist">
 <li><strong>Mun, D.-G.</strong>, Vanderboom, P. M., Madugundu, A. K., Garapati, K., Chavan, S., Peterson, J. A., Saraswat, M., and Pandey, A. DIA-based proteome profiling of nasopharyngeal swabs from COVID-19 patients. Journal of Proteome Research. 2021, 20, 4165-4175.</li>
 <li>Vanderboom, P. M., <strong>Mun, D.-G.</strong>, Madugundu, A. K., Mangalaparthi, K. K., Saraswat, M., Garapati, K., Chakraborty, R., Ebihara, H., Sun, J., and Pandey, A. Proteomic signature of host response to SARS-CoV-2 infection in the nasopharynx. Molecular &amp; Cellular Proteomics. 2021, 20, 100134.</li>
@@ -284,53 +312,76 @@ main section{border-bottom:none}
 <li>Renuse, S., Vanderboom, P. M., Maus, A. D., Kemp, J. V., Gurtner, K. M., Madugundu, A. K., Chavan, S., Peterson, J. A., Madden, B. J., Mangalaparthi, K. K., <strong>Mun, D.-G.</strong>, Singh, S., Kipp, B. R., Dasari, S., Singh, R. J., Grebe, S. K., and Pandey, A. A mass spectrometry-based targeted assay for detection of SARS-CoV-2 antigen from clinical specimens. EBioMedicine. 2021, 69.</li>
 <li>Prakash, A., Taylor, L., Varkey, M., Hoxie, N., Mohammed, Y., Goo, Y. A., Peterman, S., Moghekar, A., Yuan, Y., Glaros, T., Steele, J. R., Faridi, P., Parihari, S., Srivastava, S., Otto, J. J., Nyalwidhe, J. O., Semmes, O. J., Moran, M. F., Madugundu, A., <strong>Mun, D.-G.</strong>, Pandey, A., Mahoney, K. E., Shabanowitz, J., Saxena, S., and Orsburn, B. C. Reinspection of a clinical proteomics tumor analysis consortium (CPTAC) dataset with cloud computing reveals abundant post-translational modifications and protein sequence variants. Cancers. 2021, 13, 5034.</li>
 </ul>
+</div></div>
+<div class="band"><div class="wrap">
 <h4 class="yr">2020</h4><ul class="plist">
 <li><strong>Mun, D.-G.</strong>, Renuse, S., Saraswat, M., Madugundu, A., Udainiya, S., Kim, H., Park, S. R., Zhao, H., Nirujogi, R. S., Na, C. H., Kannan, N., Yates J. R., Lee, S.-W., and Pandey, A. PASS-DIA: A data-independent acquisition approach for discovery studies. Analytical Chemistry. 2020, 92, 14466-14475.</li>
 </ul>
+</div></div>
+<div class="band t"><div class="wrap">
 <h4 class="yr">2019</h4><ul class="plist">
 <li><strong>Mun, D.-G.*</strong>, Nam, D.*, Kim, H., Pandey, A., and Lee, S.-W. Accurate precursor mass assignment improves peptide identification in data-independent acquisition mass spectrometry. Analytical Chemistry. 2019, 91, 8453-8460.</li>
 <li><strong>Mun, D.-G.*</strong>, Bhin, J.*, Kim, S.*, Kim, H.*, Jung, J.*, Jang, Y., Park J.-M., Kim, H., Lee, H., Bae, J., Back S., Kim, S.-J., Kim, J., Park, H., Li, H., Hwang, K.-B., Park, Y., Yook, J., Kim, B., Kwon, S.Y., Ryu, S.Y., Park, D.Y., Jeon, T.Y., Kim, D.H., Lee, J.-H., Han, S.-U., Song, K.S., Park, D., Park, J.W., Yu, M.-H., Lee, H., Kim, K.P., Yang, E.K., Kim, H.K., Paek, E., Lee, S., Lee, S.-W., and Hwang, D. Proteogenomic characterization of human early onset gastric cancer. Cancer Cell. 2019, 35, 111-124.</li>
 </ul>
+</div></div>
+<div class="band"><div class="wrap">
 <h4 class="yr">2018</h4><ul class="plist">
 <li>Park, J. W., Kim, M.-S., Voon, D. C., Kim, S.-J., Bae, J., <strong>Mun, D.-G.</strong>, Ko, S.-I., Kim, H. K., Lee, S.-W., and Kim, D.-Y. Multi-omics analysis identifies pathways and genes involved in diffuse-type gastric carcinogenesis induced by E-cadherin, p53, and Smad4 loss in mice. Molecular Carcinogenesis. 2018, 57, 947-954.</li>
 <li>Madar, I. H., Lee, W, Wang, X, Ko, S.-I., Kim, H., <strong>Mun, D.-G.</strong>, Zhang, B., and Lee, S.-W. Comprehensive and sensitive proteogenomics data analysis strategy based on complementary multi-stage database search. International Journal of Mass Spectrometry. 2018, 427, 11-19.</li>
 </ul>
+</div></div>
+<div class="band t"><div class="wrap">
 <h4 class="yr">2017</h4><ul class="plist">
 <li>Madar, I. H., Ko, S.-I., Kim, H., <strong>Mun, D.-G.</strong>, Kim, S., Smith, R., and Lee, S.-W. Multiplexed post-experimental monoisotopic mass refinement (mPE-MMR) to increase sensitivity and accuracy in peptide identifications from tandem mass spectra of co-fragmentation. Analytical Chemistry. 2017, 89, 1244-1253.</li>
 </ul>
+</div></div>
+<div class="band"><div class="wrap">
 <h4 class="yr">2016</h4><ul class="plist">
 <li>Lee, H., <strong>Mun, D.-G.</strong>, So, J. E., Bae, J., Kim, H., Masselon, C., and Lee, S.-W. Efficient exploitation of separation space in two-dimensional liquid chromatography system for comprehensive and efficient proteomic analyses. Analytical Chemistry. 2016, 88, 11734-11741.</li>
 <li>Lee, S. J., Choi, T. S., Lee, J. W., Lee, H. J., <strong>Mun, D.-G.</strong>, Akashi, S., Lee, S.-W., Lim, M. H., and Kim, H. Structure and assembly mechanisms of toxic human islet amyloid polypeptide oligomers associated with copper. Chemical Science. 2016, 7, 5398-5406.</li>
 </ul>
+</div></div>
+<div class="band t"><div class="wrap">
 <h4 class="yr">2015</h4><ul class="plist">
 <li>Park, J.-M.*, Park, J.-H.*, <strong>Mun, D.-G.*</strong>, Bae, J., Jung, J. H., Back, S., Lee, H., Kim, H., Jung, H.-J., Kim, H. K., Lee, H., Kim, K. P., Hwang, D., and Lee, S.-W. Integrated analysis of global proteome, phosphoproteome, and glycoproteome enables complementary interpretation of disease-related protein networks. Scientific Reports. 2015, 5, 18189.</li>
 <li>Lee, H., <strong>Mun, D.-G.</strong>, Bae, J., Kim, H., Oh, S. Y., Park, Y. S., Lee, J.-H., and Lee, S.-W. A simple dual online ultra-high pressure liquid chromatography system (sDO-UHPLC) for high throughput proteome analysis. Analyst. 2015, 140, 5700-5706.</li>
 </ul>
+</div></div>
+<div class="band"><div class="wrap">
 <h4 class="yr">2014</h4><ul class="plist">
 <li>Park, H., Bae, J., Kim, H., Kim, S., Kim, H., <strong>Mun, D.-G.</strong>, Lee, W., Joh, Y., Chae, S., Lee, S., Kim, H. K., Hwang, D., Paek, E., and Lee, S.-W. Compact variant-rich customized sequence database and a fast and sensitive database search for efficient proteogenomics analysis. Proteomics. 2014, 14, 2742-2749.</li>
 <li>Li, H., Hwang, K.-B., <strong>Mun, D.-G.</strong>, Kim, H., Lee, H., Lee, S.-W., and Paek, E. Estimating influence of co-fragmentation on peptide quantification and identification in iTRAQ experiments by simulating multiplexed spectra. Journal of Proteome Research. 2014, 13, 3488-3497.</li>
 <li>Kim, S.-J., Chae, S., Kim, H., <strong>Mun, D.-G.</strong>, Back, S., Choi, H. Y., Park, K. S., Hwang, D., Choi, S. H., and Lee, S.-W. A protein profile of visceral adipose tissues linked to early pathogenesis of type 2 diabetes mellitus. Molecular &amp; Cellular Proteomics. 2014, 13, 811-822.</li>
 <li>Madar, I. H., Back, S., <strong>Mun, D.-G.</strong>, Kim, H., Jung, J. H., Kim, K. P., and Lee, S.-W. Reduction of ambiguity in phosphorylation-site localization in large-scale phosphopeptide profiling by data filter using unique mass class information. Bulletin of The Korean Chemical Society. 2014, 35, 845-850.</li>
 </ul>
+</div></div>
+<div class="band t"><div class="wrap">
 <h4 class="yr">2013</h4><ul class="plist">
 <li>Yi, J.-S.*, <strong>Mun, D.-G.*</strong>, Lee, H., Park, J.-S., Lee, J.-W., Lee, J.-S., Kim, S.-J., Cho, B. R., Lee, S.-W., and Ko, Y.-G. PTRF/Cavin-1 is essential for multidrug resistance in cancer cells. Journal of Proteome Research. 2013, 12, 605-614.</li>
 </ul>
+</div></div>
+<div class="band"><div class="wrap">
 <h4 class="yr">2012</h4><ul class="plist">
 <li>Lee, J. H., Hyung, S.-W., <strong>Mun, D.-G.</strong>, Jung, H.-J., Kim, H., Lee, H., Kim, S.-J., Park, K. S., Moore, R. J., Smith, R. D., and Lee, S.-W. Fully automated multifunctional ultrahigh pressure liquid chromatography system for advanced proteome analyses. Journal of Proteome Research. 2012, 11, 4373-4381.</li>
 </ul>
+</div></div>
+<div class="band t"><div class="wrap">
 <h4 class="yr">2011</h4><ul class="plist">
 <li>Hyung, S.-W., Kim, M.-S., <strong>Mun, D.-G.</strong>, Lee, H., and Lee, S.-W. The effect and potential of using a temperature controlled separation column with ultra-high pressure microcapillary liquid chromatography/tandem mass spectrometry on proteomic analysis. Analyst. 2011, 136, 2100-2105.</li>
 </ul>
+</div></div>
+<div class="band"><div class="wrap">
 <h4 class="yr">2010</h4><ul class="plist">
 <li>Jung, H.-J., Purvine, S. O., Kim, H., Petyuk, V. A., Hyung, S.-W., Monroe, M. E., <strong>Mun, D.-G.</strong>, Kim, K.-C., Park, J.-M., Kim, S.-J., Tolic, N., Slysz, G. W., Moore, R. J., Zhao, R., Adkins, J. N., Anderson, G. A., Lee, H., Camp II, D. G., Yu, M.-H., Smith, R. D., and Lee, S.-W. Integrated post-experiment monoisotopic mass refinement: An integrated approach to accurately assign monoisotopic precursor masses to tandem mass spectrometric data. Analytical Chemistry. 2010, 82, 8510-8518.</li>
 </ul>
-</div>
-<h3 class="pub-h" style="margin-top:44px">Patents</h3><ul class="plist">
+</div></div>
+<div class="band t"><div class="wrap">
+<h3 class="pub-h">Patents</h3><ul class="plist">
 <li>Lee, S.-W., Hyung, S.-W., Lee, J. H., Kim, K.-C., <strong>Mun, D.-G.</strong>, Multi-functional selection valve, multi-functional and fully automated liquid chromatography device with the same, and sample analysis method using the same. US Patent (9,435,771 B2), 2016</li>
 <li>Paek, E., Lee, S.-W., Hwang, K.-B., Li, H., Kim, H., <strong>Mun, D.-G.</strong>, Method and system for identification and quantification of peptide considering noise of quantitative mass spectrometry analysis based on isobaric tag. Korea Patent (10-1768098), 2017</li>
 <li>Lee, S.-W., Hyung, S.-W., Lee, J. H., Kim, K.-C., <strong>Mun, D.-G.</strong>, Automated dual online multi-functional liquid chromatography device. Korea Patent (10-1120944), 2012</li>
 </ul>
-  </div>
+</div></div>
 </section>
 </main>
 

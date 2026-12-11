@@ -207,6 +207,21 @@ main section{border-bottom:none}
 .site-foot a{color:#fff}
 @media (max-width:860px){.contact-grid{grid-template-columns:1fr}}
 @media (max-width:640px){.hero{min-height:auto}}
+
+/* alternating bands */
+main section{padding:0}
+.band{padding:56px 0;background:#FFFFFF}
+.band.t{background:#EEF2F7}
+.band.page-band{padding:52px 0 40px}
+.band.page-band h1.page-h{margin-bottom:0}
+.band.page-band .overview{margin:28px 0 0}
+.band.page-band .subnav{margin:20px 0 0}
+.band > .wrap > :first-child{margin-top:0}
+.band > .wrap > :last-child{margin-bottom:0}
+.band .grp{margin-top:0}
+.band .goal{margin-top:0}
+.band.t .theme,.band.t .card,.band.t .contact-card{border-color:#DCE3EC}
+@media (max-width:640px){.band{padding:44px 0}.band.page-band{padding:40px 0 32px}}
 </style>
 </head>
 <body>
@@ -237,13 +252,14 @@ main section{border-bottom:none}
 
 <main id="main">
 <section id="people">
-  <div class="wrap">
-    <h1 class="page-h">Members</h1>
+<div class="band t page-band"><div class="wrap">
+<h1 class="page-h">Members</h1>
     <nav class="subnav" aria-label="Members sections">
       <a href="#professor">Professor</a><a href="#graduates">Graduates</a><a href="#postdocs">Postdoctoral Researchers</a><a href="#administrators">Administrators</a><a href="#positions">Position Available</a>
     </nav>
-
-    <h3 class="grp" id="professor">Professor</h3>
+</div></div>
+<div class="band"><div class="wrap">
+<h3 class="grp" id="professor">Professor</h3>
     <div class="pi">
       <div class="pi-photo"><img src="assets/images/pi-portrait.jpg" alt="Portrait of Dong-Gi Mun" width="220" height="293"></div>
       <div>
@@ -272,23 +288,27 @@ main section{border-bottom:none}
         </div>
       </div>
     </div>
-
-    <h3 class="grp" id="graduates">Graduates</h3>
+</div></div>
+<div class="band t"><div class="wrap">
+<h3 class="grp" id="graduates">Graduates</h3>
     <p class="empty-grp">We are recruiting Ph.D. students. See <a href="#positions">Position Available</a>.</p>
-
-    <h3 class="grp" id="postdocs">Postdoctoral Researchers</h3>
-
-    <h3 class="grp" id="administrators">Administrators</h3>
+</div></div>
+<div class="band"><div class="wrap">
+<h3 class="grp" id="postdocs">Postdoctoral Researchers</h3>
+</div></div>
+<div class="band t"><div class="wrap">
+<h3 class="grp" id="administrators">Administrators</h3>
     <p class="empty-grp">To be announced.</p>
-
-    <h3 class="grp" id="positions">Position Available</h3>
+</div></div>
+<div class="band"><div class="wrap">
+<h3 class="grp" id="positions">Position Available</h3>
     <p class="section-intro" style="margin-bottom:24px">We welcome motivated people interested in mass spectrometry, proteomics, and cancer biology. Please send your CV and a brief statement of interest to <a href="mailto:dgmun@kaist.ac.kr">dgmun@kaist.ac.kr</a>.</p>
     <div class="join">
       <div class="card"><h3>Graduate students</h3><p>PhD applicants through the KAIST Graduate School of Medical Science and Engineering.</p></div>
       <div class="card"><h3>Postdoctoral researchers</h3><p>Researchers with experience in proteomics, mass spectrometry, or computational analysis.</p></div>
       <div class="card"><h3>Undergraduate interns</h3><p>Students who want hands-on research experience in single cell proteomics.</p></div>
     </div>
-  </div>
+</div></div>
 </section>
 </main>
 
