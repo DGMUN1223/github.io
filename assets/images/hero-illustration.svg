@@ -78,7 +78,7 @@
 
 <!-- readouts: proteome + PTMs -->
 <path d="M622 374C622 360 626 346 630 332" fill="none" stroke="#15233D" stroke-width="2" stroke-dasharray="6 6" opacity=".5"/>
-<text class="lbl" x="674" y="88" text-anchor="middle">Proteome</text>
+<text class="lbl" x="674" y="83" text-anchor="middle">Proteome</text>
 <g class="bob d5">
   <rect x="604" y="98" width="140" height="92" rx="14" fill="#FFFFFF" stroke="#15233D" stroke-width="3"/>
   <line x1="618" y1="172" x2="730" y2="172" stroke="#15233D" stroke-width="2"/>

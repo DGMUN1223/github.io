@@ -237,6 +237,26 @@ main section{padding:0}
 @media (max-width:860px){.chb-grid{flex:none;width:100%}}
 @media (max-width:640px){.chb-grid{grid-template-columns:1fr;gap:10px}.chd{margin-bottom:12px}}
 @media (max-width:560px){.chb-t{font-size:18px}}
+
+.ra-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
+.ra{background:#FFFFFF;border:2.5px solid #15233D;border-radius:18px;box-shadow:5px 5px 0 var(--c);padding:16px 18px 20px;display:flex;flex-direction:column}
+.ra-art{background:color-mix(in srgb,var(--c) 9%,#FFFFFF);border-radius:12px;padding:8px 6px;margin-bottom:14px}
+.ra-art svg{display:block;width:100%;height:auto}
+.ra-t{margin:0 0 8px;font-size:16.5px;line-height:1.3;font-weight:700;color:var(--c)}
+.ra-d{margin:0;font-size:14.5px;line-height:1.55;color:#33415C}
+@media (max-width:1100px){.ra-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:760px){.ra-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.ra-grid{grid-template-columns:1fr}}
+.ra-conv{position:relative;height:96px;margin:6px 0 4px}
+.ra-lines{position:absolute;left:0;top:0;width:100%;height:70px}
+.ra-head{position:absolute;left:50%;top:62px;transform:translateX(-50%)}
+.goal-fig{justify-content:center}
+.goal-box{flex:0 1 640px;background:#FFFFFF;border:2.5px solid #15233D;border-radius:18px;box-shadow:6px 6px 0 #E8812F;padding:26px 30px}
+.goal-k{margin:0 0 8px;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#E8812F}
+.goal-t{margin:0;font-size:20px;line-height:1.55;font-weight:600;color:#15233D}
+@media (max-width:1100px){.ra-lines{display:none}.ra-conv{height:60px}.ra-head{top:14px}}
+@media (max-width:860px){.goal-box{flex:none;width:100%}}
+@media (max-width:560px){.goal-t{font-size:18px}}
 </style>
 </head>
 <body>
@@ -364,46 +384,145 @@ main section{padding:0}
     </div>
 </div></div>
 <div class="band t"><div class="wrap">
-<div class="plan">
-      <h3 class="sub-h">Research plan</h3>
-      <p class="plan-lead">Building a world-leading program in single cell and spatial proteomics for biomedical research</p>
-      <div class="plan-top">
-        <article class="aim" style="--c:#3F72B5;--bg:#EEF3FA">
-          <p class="aim-n">Aim 1</p><h4>Single cell proteomics</h4>
-          <p class="aim-s">Ultra-sensitive and high-throughput proteomics for single cell analysis</p>
-          <ul class="aim-l"><li>Advanced sample preparation<ul><li>Miniaturized liquid handling platform</li></ul></li><li>Advanced LC system<ul><li>Multi-analytical columns</li><li>Online PTM enrichment system</li></ul></li><li>Advanced mass spectrometry<ul><li>Targeted proteome profiling</li><li>Targeted analysis of PTMs</li><li>Multiplexing to enhance throughput</li></ul></li></ul>
-          <p class="aim-app"><strong>Applications</strong>Cell lines · Primary cells (immune cells)</p>
-        </article>
-        <div class="transfer" aria-hidden="true"><span>Transfer technologies</span><svg viewBox="0 0 40 24" width="40" height="24"><path d="M2 12h32M26 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <p class="sr-only">Technologies developed in Aim 1 are transferred to Aim 2.</p>
-        <article class="aim" style="--c:#467A2A;--bg:#F0F6EC">
-          <p class="aim-n">Aim 2</p><h4>Spatial proteomics</h4>
-          <p class="aim-s">Mapping proteins in space and at subcellular resolution</p>
-          <ul class="aim-l"><li>LCM-based proteomics</li><li>Single organelle isolation<ul><li>Single nuclei</li><li>Single mitochondria</li></ul></li><li>Subcellular proteome profiling<ul><li>Tissue expansion</li><li>Enrichment — immunoprecipitation</li><li>Proximity labeling</li></ul></li></ul>
-          <p class="aim-app"><strong>Applications</strong>Tissues and FFPE tissues · Cancers (tumor microenvironment) · Neurodegenerative diseases</p>
-        </article>
-      </div>
-      <article class="aim aim3" style="--c:#B33A3A;--bg:#FBEFEF">
-        <p class="aim-n">Aim 3</p><h4>Computational integration</h4>
-        <p class="aim-s">Enabling advanced single cell proteomics data analysis, trained on data generated in Aims 1 and 2</p>
-        <ul class="aim-l"><li>Spectral libraries for PTMs and non-canonical events</li><li>ML-based approach for identification and quantitation</li><li>Proteogenomics at the single cell level</li></ul>
-      </article>
-      <div class="outcomes">
-        <p class="aim-n" style="--c:#7A5A00">Expected outcomes</p>
-        <ul>
-          <li>Deeper insights into cellular heterogeneity</li>
-          <li>Spatial and subcellular proteome profiles</li>
-          <li>Integrative analysis of transcriptome and proteome</li>
-          <li>Applications in cancer, immunology, metabolic diseases, and neuroscience</li>
-        </ul>
-      </div>
-    </div>
-</div></div>
-<div class="band"><div class="wrap">
-<div class="goal">
-      <strong>Our goal</strong>
-      <p>By advancing single cell and spatial proteomics, we aim to uncover novel cancer biology, deepen our understanding of tumor heterogeneity and cancer progression, and improve cancer diagnosis and treatment.</p>
-    </div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="ra-rough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.2" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<h3 class="sub-h">Research Areas</h3>
+<div class="ra-grid"><div class="ra" style="--c:#3F72B5"><div class="ra-art"><svg viewBox="0 0 160 120" aria-hidden="true"><g filter="url(#ra-rough)">
+<path d="M34 34h22l-5 16h-12z" fill="#8FA3BF" stroke="#15233D" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20" y="50" width="120" height="54" rx="11" fill="#22324F" stroke="#15233D" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="30" y="60" width="30" height="34" rx="6" fill="#2E4166"/>
+<circle cx="38" cy="68" r="3.2" fill="#5CD38E"/><circle cx="48" cy="68" r="3.2" fill="#F7C76B"/>
+<rect x="36" y="78" width="18" height="3.5" rx="1.75" fill="#4E6488"/><rect x="36" y="85" width="13" height="3.5" rx="1.75" fill="#4E6488"/>
+<rect x="68" y="59" width="62" height="36" rx="6" fill="#0F1B30" stroke="#15233D" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<g fill="#14918F"><rect x="75" y="80" width="5" height="8" rx="1.5"/><rect x="83" y="72" width="5" height="16" rx="1.5"/><rect x="99" y="76" width="5" height="12" rx="1.5"/><rect x="107" y="82" width="5" height="6" rx="1.5"/><rect x="115" y="78" width="5" height="10" rx="1.5"/></g>
+<rect x="91" y="64" width="5" height="24" rx="1.5" fill="#E8812F"/>
+<circle cx="45" cy="20" r="8.5" fill="#F2B48C" stroke="#15233D" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="47.5" cy="22" r="3" fill="#15233D" opacity=".2"/>
+<path d="M45 30v0" stroke="#15233D" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M140 22l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#F7C76B" stroke="#15233D" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<path d="M118 30l1.6 3.4 3.4 1.6-3.4 1.6-1.6 3.4-1.6-3.4-3.4-1.6 3.4-1.6z" fill="#F7C76B"/>
+<rect x="30" y="104" width="20" height="8" rx="3" fill="#15233D"/><rect x="110" y="104" width="20" height="8" rx="3" fill="#15233D"/></g></svg></div><h4 class="ra-t">Mass spectrometry technology</h4><p class="ra-d">Developing data acquisition strategies that improve the sensitivity, quantitative accuracy, and speed of single cell proteome analysis.</p></div><div class="ra" style="--c:#14918F"><div class="ra-art"><svg viewBox="0 0 160 120" aria-hidden="true"><g filter="url(#ra-rough)">
+<rect x="38" y="10" width="28" height="84" rx="8" fill="#EEF4F9" stroke="#15233D" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="43" y="20" width="18" height="10" rx="3" fill="#F2B48C"/>
+<rect x="43" y="38" width="18" height="10" rx="3" fill="#8FD3CF"/>
+<rect x="43" y="56" width="18" height="10" rx="3" fill="#C7B8E6"/>
+<rect x="43" y="74" width="18" height="10" rx="3" fill="#F7C76B"/>
+<path d="M46 94h12l-4 10h-4z" fill="#8FA3BF" stroke="#15233D" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M52 108c-3 4-4 6-4 8a4 4 0 0 0 8 0c0-2-1-4-4-8z" fill="#14918F"/>
+<path d="M78 100h70" stroke="#15233D" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M80 100c8 0 9-22 13-22s5 22 11 22" fill="#F2B48C" fill-opacity=".55" stroke="#E07B4A" stroke-width="2.4"/>
+<path d="M100 100c6 0 7-40 11-40s5 40 10 40" fill="#8FD3CF" fill-opacity=".55" stroke="#14918F" stroke-width="2.4"/>
+<path d="M118 100c6 0 7-28 11-28s5 28 10 28" fill="#C7B8E6" fill-opacity=".6" stroke="#7E6AA3" stroke-width="2.4"/>
+<path d="M78 26h40" stroke="#15233D" stroke-width="2" stroke-dasharray="3 5" stroke-linecap="round" opacity=".5"/>
+<path d="M112 20l8 6-8 6" fill="none" stroke="#15233D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/>
+<text x="86" y="44" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" fill="#4A5568">nL/min</text></g></svg></div><h4 class="ra-t">Separation technology</h4><p class="ra-d">Developing nanoflow liquid chromatography-based separations for highly sensitive analysis of ultra-low-input samples.</p></div><div class="ra" style="--c:#7E6AA3"><div class="ra-art"><svg viewBox="0 0 160 120" aria-hidden="true"><g filter="url(#ra-rough)">
+<rect x="14" y="12" width="104" height="70" rx="9" fill="#FFFFFF" stroke="#15233D" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M58 82l-4 14h24l-4-14" fill="#C9D6E8" stroke="#15233D" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="44" y="96" width="44" height="7" rx="3.5" fill="#C9D6E8" stroke="#15233D" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M24 70h84" stroke="#15233D" stroke-width="2"/>
+<g fill="#14918F"><rect x="30" y="56" width="5" height="14" rx="1.5"/><rect x="40" y="44" width="5" height="26" rx="1.5"/><rect x="62" y="52" width="5" height="18" rx="1.5"/><rect x="84" y="58" width="5" height="12" rx="1.5"/><rect x="94" y="50" width="5" height="20" rx="1.5"/></g>
+<rect x="51" y="34" width="5" height="36" rx="1.5" fill="#D64545"/>
+<circle cx="53.5" cy="25" r="7.5" fill="#D64545"/><text x="53.5" y="28" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.5" font-weight="700" fill="#FFFFFF">Ph</text>
+<rect x="73" y="40" width="5" height="30" rx="1.5" fill="#2F6FD0"/>
+<circle cx="75.5" cy="31" r="7.5" fill="#2F6FD0"/><text x="75.5" y="34" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="7.5" font-weight="700" fill="#FFFFFF">Ac</text>
+<line x1="134" y1="88" x2="150" y2="106" stroke="#15233D" stroke-width="7" stroke-linecap="round"/>
+<circle cx="122" cy="74" r="20" fill="#F3F7FB" fill-opacity=".92" stroke="#15233D" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.2"/>
+<g stroke="#15233D" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"><line x1="111" y1="78" x2="119" y2="70"/><line x1="119" y1="70" x2="127" y2="78"/><line x1="127" y1="78" x2="134" y2="70"/></g>
+<circle cx="111" cy="78" r="4" fill="#F2B48C" stroke="#15233D" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"/><circle cx="119" cy="70" r="4" fill="#8FD3CF" stroke="#15233D" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"/><circle cx="127" cy="78" r="4" fill="#F7C76B" stroke="#15233D" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"/><circle cx="134" cy="70" r="4" fill="#C7B8E6" stroke="#15233D" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"/></g></svg></div><h4 class="ra-t">Mass spectrometry data analysis</h4><p class="ra-d">Developing computational methods that accurately identify proteins and post-translational modifications in large-scale single cell datasets and extract their biological meaning.</p></div><div class="ra" style="--c:#AD5F1A"><div class="ra-art"><svg viewBox="0 0 160 120" aria-hidden="true"><g filter="url(#ra-rough)">
+<rect x="12" y="64" width="136" height="42" rx="7" fill="#EEF4F9" stroke="#15233D" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M30 86c0-14 22-18 44-16s46-4 54 8-14 22-48 22-50-2-50-14z" fill="#F6D9C8" stroke="#B5543A" stroke-width="2.4"/>
+<g fill="#B5543A" opacity=".55"><circle cx="46" cy="86" r="2.4"/><circle cx="58" cy="80" r="2.4"/><circle cx="62" cy="92" r="2.4"/><circle cx="96" cy="78" r="2.4"/><circle cx="104" cy="90" r="2.4"/><circle cx="116" cy="82" r="2.4"/><circle cx="74" cy="96" r="2.4"/></g>
+<circle cx="82" cy="85" r="8" fill="#FFFFFF" stroke="#B5543A" stroke-width="2" stroke-dasharray="3 2.5"/>
+<rect x="68" y="4" width="28" height="16" rx="4" fill="#22324F" stroke="#15233D" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M78 20h8l-2 6h-4z" fill="#8FA3BF" stroke="#15233D" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<path d="M80 26l-1 50M84 26l1 50" stroke="#D64545" stroke-width="2.2" opacity=".85"/>
+<path d="M80 26h4l2 50h-8z" fill="#D64545" opacity=".18"/>
+<path d="M98 58c12-6 20-14 22-26" fill="none" stroke="#15233D" stroke-width="2" stroke-dasharray="3 4" stroke-linecap="round" opacity=".55"/>
+<g><circle cx="124" cy="24" r="10" fill="#F6D9C8" stroke="#B5543A" stroke-width="2.4"/><circle cx="121" cy="22" r="2.4" fill="#B5543A" opacity=".55"/><circle cx="127" cy="27" r="2.4" fill="#B5543A" opacity=".55"/></g>
+<path d="M140 10l2 4.5 4.5 2-4.5 2-2 4.5-2-4.5-4.5-2 4.5-2z" fill="#F7C76B"/></g></svg></div><h4 class="ra-t">Spatial proteomics technology</h4><p class="ra-d">Combining laser microdissection with ultra-low-input sample preparation to profile proteomes while preserving spatial context within tissues.</p></div><div class="ra" style="--c:#467A2A"><div class="ra-art"><svg viewBox="0 0 160 120" aria-hidden="true"><g filter="url(#ra-rough)">
+<g transform="rotate(-12 40 60)">
+<rect x="28" y="22" width="24" height="80" rx="12" fill="#FFFFFF" stroke="#15233D" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M28.5 60h23v30a11.5 11.5 0 0 1-23 0z" fill="#D64545"/>
+<rect x="28" y="22" width="24" height="80" rx="12" fill="none" stroke="#15233D" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="25" y="12" width="30" height="16" rx="5" fill="#2F6FD0" stroke="#15233D" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="33" y="42" width="14" height="8" rx="2" fill="#EEF2F7" stroke="#15233D" stroke-width="1.6"/>
+</g>
+<circle cx="108" cy="66" r="34" fill="#FFFFFF" stroke="#15233D" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="108" cy="66" r="23" fill="#F3E6DA" stroke="#15233D" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2"/>
+<circle cx="108" cy="66" r="11" fill="#E8812F" stroke="#15233D" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2"/>
+<line x1="150" y1="22" x2="111" y2="63" stroke="#15233D" stroke-width="3" stroke-linecap="round"/>
+<path d="M150 22l-1-10M150 22l10 1M146 26l-1-10M146 26l10 1" stroke="#467A2A" stroke-width="3" stroke-linecap="round"/>
+<path d="M70 16l2 4.5 4.5 2-4.5 2-2 4.5-2-4.5-4.5-2 4.5-2z" fill="#F7C76B"/></g></svg></div><h4 class="ra-t">Clinical proteomics and biomarker discovery</h4><p class="ra-d">Applying these technologies to clinical specimens from cancer and other diseases to uncover disease mechanisms and discover biomarkers and therapeutic targets.</p></div></div>
+<div class="ra-conv" aria-hidden="true"><svg class="ra-lines" viewBox="0 0 1000 70" preserveAspectRatio="none"><path d="M100 0C100 40 500 30 500 70" fill="none" stroke="#15233D" stroke-width="2.5" stroke-dasharray="7 6" vector-effect="non-scaling-stroke"/><path d="M300 0C300 40 500 30 500 70" fill="none" stroke="#15233D" stroke-width="2.5" stroke-dasharray="7 6" vector-effect="non-scaling-stroke"/><path d="M500 0C500 40 500 30 500 70" fill="none" stroke="#15233D" stroke-width="2.5" stroke-dasharray="7 6" vector-effect="non-scaling-stroke"/><path d="M700 0C700 40 500 30 500 70" fill="none" stroke="#15233D" stroke-width="2.5" stroke-dasharray="7 6" vector-effect="non-scaling-stroke"/><path d="M900 0C900 40 500 30 500 70" fill="none" stroke="#15233D" stroke-width="2.5" stroke-dasharray="7 6" vector-effect="non-scaling-stroke"/></svg><svg class="ra-head" viewBox="0 0 40 34" width="40" height="34"><path d="M20 0v26M8 16l12 12 12-12" fill="none" stroke="#15233D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<div class="ch-fig goal-fig">
+<div class="ch-person"><svg class="sci-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 340" width="250" height="340" role="img" aria-label="Illustration: a smiling scientist in a lab coat with a lightbulb idea above the head">
+<style>
+  .rh-think{animation:rh-think 3s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+  @keyframes rh-think{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-5px) rotate(4deg)}}
+  @media (prefers-reduced-motion:reduce){.rh-think{animation:none}}
+
+</style>
+<defs>
+  <filter id="rh-rough" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="rh-rough2" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="11" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4.5" xChannelSelector="G" yChannelSelector="R"/>
+  </filter>
+  <pattern id="rh-hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#9FB3CF" stroke-width="1.6"/>
+  </pattern>
+</defs>
+<g id="rh-art" filter="url(#rh-rough)">
+
+<!-- thought bubble -->
+<circle cx="166" cy="102" r="6" fill="#FFFFFF" stroke="#15233D" stroke-width="3"/>
+<circle cx="176" cy="84" r="8.5" fill="#FFFFFF" stroke="#15233D" stroke-width="3"/>
+<g class="rh-think">
+  <circle cx="186" cy="44" r="36" fill="#FFFFFF" stroke="#15233D" stroke-width="2.8"/>
+  <g><path d="M186 22c-11 0-19 8-19 18 0 7 4 11 7 14 2 2 3 4 3 7h18c0-3 1-5 3-7 3-3 7-7 7-14 0-10-8-18-19-18z" fill="#F7C76B" stroke="#15233D" stroke-width="2.6" stroke-linejoin="round"/><rect x="177" y="61" width="18" height="6" rx="2" fill="#C9D6E8" stroke="#15233D" stroke-width="2.2"/><rect x="179" y="67" width="14" height="5" rx="2" fill="#C9D6E8" stroke="#15233D" stroke-width="2.2"/><path d="M181 50l5-8 5 8" fill="none" stroke="#E8812F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M160 22l-6-4M212 22l6-4M156 40h-7M216 40h7" stroke="#E8812F" stroke-width="2.6" stroke-linecap="round"/></g>
+</g>
+
+<!-- lab coat body -->
+<path d="M44 336v-70c0-34 22-58 56-62h26c34 4 56 28 56 62v70z" fill="#FFFFFF" stroke="#15233D" stroke-width="2.8" stroke-linejoin="round"/>
+<!-- shirt + tie -->
+<path d="M96 204l17 46 17-46z" fill="#8FD3CF" stroke="#15233D" stroke-width="3" stroke-linejoin="round"/>
+<path d="M109 214h8l-1 6 4 26-7 9-7-9 4-26z" fill="#2F6FD0" stroke="#15233D" stroke-width="2" stroke-linejoin="round"/>
+<!-- lapels -->
+<path d="M96 204l-14 22 14 6 17 18M130 204l14 22-14 6-17 18" fill="none" stroke="#15233D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="113" y1="250" x2="113" y2="336" stroke="#15233D" stroke-width="3"/>
+<!-- buttons -->
+<circle cx="122" cy="276" r="3.5" fill="#15233D"/><circle cx="122" cy="304" r="3.5" fill="#15233D"/>
+<!-- pocket with pens -->
+<path d="M64 262v-16" stroke="#E8812F" stroke-width="5" stroke-linecap="round"/>
+<path d="M73 262v-20" stroke="#14918F" stroke-width="5" stroke-linecap="round"/>
+<rect x="56" y="258" width="28" height="24" rx="4" fill="#FFFFFF" stroke="#15233D" stroke-width="3"/>
+
+<!-- arm raised to chin (thinking) -->
+<path d="M166 236C182 262 176 290 156 280C142 272 132 236 124 196" fill="none" stroke="#15233D" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M166 236C182 262 176 290 156 280C142 272 132 236 124 196" fill="none" stroke="#FFFFFF" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"/>
+
+<!-- neck + head -->
+<rect x="100" y="178" width="26" height="24" rx="6" fill="#F2C9A5" stroke="#15233D" stroke-width="3"/>
+<circle cx="113" cy="146" r="40" fill="#F2C9A5" stroke="#15233D" stroke-width="2.8"/>
+<path d="M73 140q2-48 44-48q36 2 37 42q-14-14-36-14q-20 0-27 8q-8 6-18 12z" fill="#15233D" stroke="#15233D" stroke-width="3" stroke-linejoin="round"/>
+<!-- glasses -->
+<g fill="none" stroke="#15233D" stroke-width="2.8">
+  <circle cx="98" cy="150" r="11"/><circle cx="130" cy="150" r="11"/><path d="M109 150h10"/>
+</g>
+<path d="M93.5 153q4.5-5 9 0M125.5 153q4.5-5 9 0" fill="none" stroke="#15233D" stroke-width="2.6" stroke-linecap="round"/>
+<!-- puzzled brows + mouth -->
+<path d="M89 132q6-4 13-2M124 130q7-2 13 2" stroke="#15233D" stroke-width="3" stroke-linecap="round"/>
+<path d="M101 167q12 12 24 0" fill="none" stroke="#15233D" stroke-width="2.8" stroke-linecap="round"/>
+<circle cx="88" cy="166" r="6" fill="#E89A86" opacity=".45"/><circle cx="140" cy="166" r="6" fill="#E89A86" opacity=".45"/>
+<!-- hand at chin -->
+<circle cx="124" cy="190" r="12" fill="#F2C9A5" stroke="#15233D" stroke-width="3"/>
+</g>
+<!-- second pencil pass -->
+<use href="#rh-art" transform="translate(1.6 -1.2)" filter="url(#rh-rough2)" opacity=".28"/>
+</svg></div>
+<div class="goal-box"><p class="goal-k">Our goal</p><p class="goal-t">By advancing single cell and spatial proteomics, we aim to uncover novel cancer biology, deepen our understanding of tumor heterogeneity and cancer progression, and improve cancer diagnosis and treatment.</p></div>
+</div>
 </div></div>
 </section>
 </main>
