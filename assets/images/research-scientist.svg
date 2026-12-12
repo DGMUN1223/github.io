@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 340" role="img" aria-label="Illustration: a scientist in a lab coat, thinking, with a question mark above the head">
+<style>
+  .think{animation:think 3s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+  @keyframes think{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-5px) rotate(4deg)}}
+  @media (prefers-reduced-motion:reduce){.think{animation:none}}
+  .fall{transform-box:fill-box;transform-origin:50% 50%;animation:fall 3.6s cubic-bezier(.45,0,.85,.6) infinite;opacity:0}
+  .f1{animation-delay:0s}.f2{animation-delay:-.6s}.f3{animation-delay:-1.2s}.f4{animation-delay:-1.8s}.f5{animation-delay:-2.4s}.f6{animation-delay:-3s}
+  .fall.f2,.fall.f5{animation-duration:4.1s}
+  @keyframes fall{0%{transform:translate(0,-40px) rotate(0);opacity:0}12%{opacity:1}75%{opacity:1}100%{transform:translate(var(--dx),190px) rotate(160deg);opacity:0}}
+  @media (prefers-reduced-motion:reduce){.fall{animation:none;opacity:1;transform:translate(var(--sx),var(--sy))}}
+
+</style>
+<defs>
+  <filter id="rough" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="rough2" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="11" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4.5" xChannelSelector="G" yChannelSelector="R"/>
+  </filter>
+  <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#9FB3CF" stroke-width="1.6"/>
+  </pattern>
+</defs>
+<g id="art" filter="url(#rough)">
+
+<!-- thought bubble -->
+<circle cx="166" cy="102" r="6" fill="#FFFFFF" stroke="#15233D" stroke-width="3"/>
+<circle cx="176" cy="84" r="8.5" fill="#FFFFFF" stroke="#15233D" stroke-width="3"/>
+<g class="think">
+  <circle cx="186" cy="44" r="36" fill="#FFFFFF" stroke="#15233D" stroke-width="2.8"/>
+  <text x="186" y="62" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="50" font-weight="800" fill="#E8812F">?</text>
+</g>
+
+<!-- lab coat body -->
+<path d="M44 336v-70c0-34 22-58 56-62h26c34 4 56 28 56 62v70z" fill="#FFFFFF" stroke="#15233D" stroke-width="2.8" stroke-linejoin="round"/>
+<!-- shirt + tie -->
+<path d="M96 204l17 46 17-46z" fill="#8FD3CF" stroke="#15233D" stroke-width="3" stroke-linejoin="round"/>
+<path d="M109 214h8l-1 6 4 26-7 9-7-9 4-26z" fill="#2F6FD0" stroke="#15233D" stroke-width="2" stroke-linejoin="round"/>
+<!-- lapels -->
+<path d="M96 204l-14 22 14 6 17 18M130 204l14 22-14 6-17 18" fill="none" stroke="#15233D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="113" y1="250" x2="113" y2="336" stroke="#15233D" stroke-width="3"/>
+<!-- buttons -->
+<circle cx="122" cy="276" r="3.5" fill="#15233D"/><circle cx="122" cy="304" r="3.5" fill="#15233D"/>
+<!-- pocket with pens -->
+<path d="M64 262v-16" stroke="#E8812F" stroke-width="5" stroke-linecap="round"/>
+<path d="M73 262v-20" stroke="#14918F" stroke-width="5" stroke-linecap="round"/>
+<rect x="56" y="258" width="28" height="24" rx="4" fill="#FFFFFF" stroke="#15233D" stroke-width="3"/>
+
+<!-- arm raised to chin (thinking) -->
+<path d="M166 236C182 262 176 290 156 280C142 272 132 236 124 196" fill="none" stroke="#15233D" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M166 236C182 262 176 290 156 280C142 272 132 236 124 196" fill="none" stroke="#FFFFFF" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"/>
+
+<!-- neck + head -->
+<rect x="100" y="178" width="26" height="24" rx="6" fill="#F2C9A5" stroke="#15233D" stroke-width="3"/>
+<circle cx="113" cy="146" r="40" fill="#F2C9A5" stroke="#15233D" stroke-width="2.8"/>
+<path d="M73 140q2-48 44-48q36 2 37 42q-14-14-36-14q-20 0-27 8q-8 6-18 12z" fill="#15233D" stroke="#15233D" stroke-width="3" stroke-linejoin="round"/>
+<!-- glasses -->
+<g fill="none" stroke="#15233D" stroke-width="2.8">
+  <circle cx="98" cy="150" r="11"/><circle cx="130" cy="150" r="11"/><path d="M109 150h10"/>
+</g>
+<circle cx="98" cy="151" r="3" fill="#15233D"/><circle cx="130" cy="151" r="3" fill="#15233D"/>
+<!-- puzzled brows + mouth -->
+<path d="M88 132l14-3M124 128l14 4" stroke="#15233D" stroke-width="3" stroke-linecap="round"/>
+<path d="M104 172q5-3 10 0t10 0" fill="none" stroke="#15233D" stroke-width="2.8" stroke-linecap="round"/>
+<!-- hand at chin -->
+<circle cx="124" cy="190" r="12" fill="#F2C9A5" stroke="#15233D" stroke-width="3"/>
+</g>
+<!-- falling single cells -->
+<g filter="url(#rough)">
+<g class="fall f1" style="--dx:-6px;--sx:0px;--sy:30px"><g transform="translate(30 0)"><circle r="9" fill="#F2B48C" stroke="#15233D" stroke-width="2.2"/><circle cx="2.7" cy="2.2" r="3.4" fill="#15233D" opacity=".2"/></g></g>
+<g class="fall f2" style="--dx:8px;--sx:0px;--sy:62px"><g transform="translate(58 0)"><circle r="8" fill="#8FD3CF" stroke="#15233D" stroke-width="2.2"/><circle cx="2.4" cy="2.0" r="3.0" fill="#15233D" opacity=".2"/></g></g>
+<g class="fall f3" style="--dx:-4px;--sx:0px;--sy:96px"><g transform="translate(42 0)"><circle r="10" fill="#F7C76B" stroke="#15233D" stroke-width="2.2"/><circle cx="3.0" cy="2.5" r="3.8" fill="#15233D" opacity=".2"/></g></g>
+<g class="fall f4" style="--dx:6px;--sx:0px;--sy:20px"><g transform="translate(74 0)"><circle r="8" fill="#C7B8E6" stroke="#15233D" stroke-width="2.2"/><circle cx="2.4" cy="2.0" r="3.0" fill="#15233D" opacity=".2"/></g></g>
+<g class="fall f5" style="--dx:10px;--sx:0px;--sy:128px"><g transform="translate(22 0)"><circle r="7.5" fill="#8FD3CF" stroke="#15233D" stroke-width="2.2"/><circle cx="2.2" cy="1.9" r="2.9" fill="#15233D" opacity=".2"/></g></g>
+<g class="fall f6" style="--dx:-8px;--sx:0px;--sy:118px"><g transform="translate(64 0)"><circle r="9" fill="#F2B48C" stroke="#15233D" stroke-width="2.2"/><circle cx="2.7" cy="2.2" r="3.4" fill="#15233D" opacity=".2"/></g></g>
+</g>
+<!-- second pencil pass -->
+<use href="#art" transform="translate(1.6 -1.2)" filter="url(#rough2)" opacity=".28"/>
+</svg>
