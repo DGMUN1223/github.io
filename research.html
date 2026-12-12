@@ -251,6 +251,8 @@ main section{padding:0}
 .ra-lines{position:absolute;left:0;top:0;width:100%;height:70px}
 .ra-head{position:absolute;left:50%;top:62px;transform:translateX(-50%)}
 .goal-fig{justify-content:center}
+.goal-fig .ch-person{flex:0 0 340px}
+@media (max-width:860px){.goal-fig .ch-person{flex:none;width:280px}}
 .goal-box{flex:0 1 640px;background:#FFFFFF;border:2.5px solid #15233D;border-radius:18px;box-shadow:6px 6px 0 #E8812F;padding:26px 30px}
 .goal-k{margin:0 0 8px;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#E8812F}
 .goal-t{margin:0;font-size:20px;line-height:1.55;font-weight:600;color:#15233D}
@@ -453,11 +455,16 @@ main section{padding:0}
 <path d="M70 16l2 4.5 4.5 2-4.5 2-2 4.5-2-4.5-4.5-2 4.5-2z" fill="#F7C76B"/></g></svg></div><h4 class="ra-t">Clinical proteomics and biomarker discovery</h4><p class="ra-d">Applying these technologies to clinical specimens from cancer and other diseases to uncover disease mechanisms and discover biomarkers and therapeutic targets.</p></div></div>
 <div class="ra-conv" aria-hidden="true"><svg class="ra-lines" viewBox="0 0 1000 70" preserveAspectRatio="none"><path d="M100 0C100 40 500 30 500 70" fill="none" stroke="#15233D" stroke-width="2.5" stroke-dasharray="7 6" vector-effect="non-scaling-stroke"/><path d="M300 0C300 40 500 30 500 70" fill="none" stroke="#15233D" stroke-width="2.5" stroke-dasharray="7 6" vector-effect="non-scaling-stroke"/><path d="M500 0C500 40 500 30 500 70" fill="none" stroke="#15233D" stroke-width="2.5" stroke-dasharray="7 6" vector-effect="non-scaling-stroke"/><path d="M700 0C700 40 500 30 500 70" fill="none" stroke="#15233D" stroke-width="2.5" stroke-dasharray="7 6" vector-effect="non-scaling-stroke"/><path d="M900 0C900 40 500 30 500 70" fill="none" stroke="#15233D" stroke-width="2.5" stroke-dasharray="7 6" vector-effect="non-scaling-stroke"/></svg><svg class="ra-head" viewBox="0 0 40 34" width="40" height="34"><path d="M20 0v26M8 16l12 12 12-12" fill="none" stroke="#15233D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
 <div class="ch-fig goal-fig">
-<div class="ch-person"><svg class="sci-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 340" width="250" height="340" role="img" aria-label="Illustration: a smiling scientist in a lab coat with a lightbulb idea above the head">
+<div class="ch-person"><svg class="sci-svg" xmlns="http://www.w3.org/2000/svg" viewBox="-140 0 390 340" width="390" height="340" role="img" aria-label="Illustration: a smiling scientist with a lightbulb idea, next to a circle of single cells, each marked with a green check">
 <style>
   .rh-think{animation:rh-think 3s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
   @keyframes rh-think{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-5px) rotate(4deg)}}
   @media (prefers-reduced-motion:reduce){.rh-think{animation:none}}
+  .rh-pop{animation:rh-blinkchk 1.6s ease-in-out infinite}
+  .rh-c1{animation-delay:0s}.rh-c2{animation-delay:.4s}.rh-c3{animation-delay:.8s}.rh-c4{animation-delay:1.2s}
+  @keyframes rh-blinkchk{0%,100%{opacity:1}50%{opacity:.15}}
+  @media (prefers-reduced-motion:reduce){.rh-pop{animation:none}}
+
 
 </style>
 <defs>
@@ -474,6 +481,19 @@ main section{padding:0}
   </pattern>
 </defs>
 <g id="rh-art" filter="url(#rh-rough)">
+<!-- understood single cells -->
+<g transform="translate(6 -96)"><circle cx="-64" cy="226" r="70" fill="#EEF4F9" stroke="#15233D" stroke-width="2.8"/>
+<circle cx="-92" cy="206" r="15" fill="#F2B48C" stroke="#15233D" stroke-width="2.5"/><circle cx="-88" cy="209" r="5.5" fill="#15233D" opacity=".18"/>
+<g class="rh-pop rh-c1"><circle cx="-80" cy="192" r="9" fill="#3FA34D" stroke="#15233D" stroke-width="2"/><path d="M-84.5 192l3 3.2 6-6.4" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="-50" cy="190" r="15" fill="#8FD3CF" stroke="#15233D" stroke-width="2.5"/><circle cx="-46" cy="193" r="5.5" fill="#15233D" opacity=".18"/>
+<g class="rh-pop rh-c2"><circle cx="-38" cy="176" r="9" fill="#3FA34D" stroke="#15233D" stroke-width="2"/><path d="M-42.5 176l3 3.2 6-6.4" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="-80" cy="252" r="15" fill="#F7C76B" stroke="#15233D" stroke-width="2.5"/><circle cx="-76" cy="255" r="5.5" fill="#15233D" opacity=".18"/>
+<g class="rh-pop rh-c3"><circle cx="-68" cy="238" r="9" fill="#3FA34D" stroke="#15233D" stroke-width="2"/><path d="M-72.5 238l3 3.2 6-6.4" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="-38" cy="240" r="15" fill="#C7B8E6" stroke="#15233D" stroke-width="2.5"/><circle cx="-34" cy="243" r="5.5" fill="#15233D" opacity=".18"/>
+<g class="rh-pop rh-c4"><circle cx="-26" cy="226" r="9" fill="#3FA34D" stroke="#15233D" stroke-width="2"/><path d="M-30.5 226l3 3.2 6-6.4" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+<path d="M12 136h48" stroke="#15233D" stroke-width="2" stroke-dasharray="4 5" stroke-linecap="round" opacity=".45"/>
+
 
 <!-- thought bubble -->
 <circle cx="166" cy="102" r="6" fill="#FFFFFF" stroke="#15233D" stroke-width="3"/>
@@ -521,7 +541,7 @@ main section{padding:0}
 <!-- second pencil pass -->
 <use href="#rh-art" transform="translate(1.6 -1.2)" filter="url(#rh-rough2)" opacity=".28"/>
 </svg></div>
-<div class="goal-box"><p class="goal-k">Our goal</p><p class="goal-t">By advancing single cell and spatial proteomics, we aim to uncover novel cancer biology, deepen our understanding of tumor heterogeneity and cancer progression, and improve cancer diagnosis and treatment.</p></div>
+<div class="goal-box"><p class="goal-k">Our goal</p><p class="goal-t">By advancing single cell and spatial proteomics, we aim to understand cellular heterogeneity and cell fate at the single cell level, open new frontiers in biology, and elucidate the molecular mechanisms of disease.</p></div>
 </div>
 </div></div>
 </section>

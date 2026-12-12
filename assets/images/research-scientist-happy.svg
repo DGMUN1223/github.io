@@ -1,8 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 340" role="img" aria-label="Illustration: a smiling scientist in a lab coat with a lightbulb idea above the head">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-140 0 390 340" role="img" aria-label="Illustration: a smiling scientist with a lightbulb idea, next to a circle of single cells, each marked with a green check">
 <style>
   .think{animation:think 3s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
   @keyframes think{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-5px) rotate(4deg)}}
   @media (prefers-reduced-motion:reduce){.think{animation:none}}
+  .pop{animation:blinkchk 1.6s ease-in-out infinite}
+  .c1{animation-delay:0s}.c2{animation-delay:.4s}.c3{animation-delay:.8s}.c4{animation-delay:1.2s}
+  @keyframes blinkchk{0%,100%{opacity:1}50%{opacity:.15}}
+  @media (prefers-reduced-motion:reduce){.pop{animation:none}}
+
 
 </style>
 <defs>
@@ -19,6 +24,19 @@
   </pattern>
 </defs>
 <g id="art" filter="url(#rough)">
+<!-- understood single cells -->
+<g transform="translate(6 -96)"><circle cx="-64" cy="226" r="70" fill="#EEF4F9" stroke="#15233D" stroke-width="2.8"/>
+<circle cx="-92" cy="206" r="15" fill="#F2B48C" stroke="#15233D" stroke-width="2.5"/><circle cx="-88" cy="209" r="5.5" fill="#15233D" opacity=".18"/>
+<g class="pop c1"><circle cx="-80" cy="192" r="9" fill="#3FA34D" stroke="#15233D" stroke-width="2"/><path d="M-84.5 192l3 3.2 6-6.4" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="-50" cy="190" r="15" fill="#8FD3CF" stroke="#15233D" stroke-width="2.5"/><circle cx="-46" cy="193" r="5.5" fill="#15233D" opacity=".18"/>
+<g class="pop c2"><circle cx="-38" cy="176" r="9" fill="#3FA34D" stroke="#15233D" stroke-width="2"/><path d="M-42.5 176l3 3.2 6-6.4" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="-80" cy="252" r="15" fill="#F7C76B" stroke="#15233D" stroke-width="2.5"/><circle cx="-76" cy="255" r="5.5" fill="#15233D" opacity=".18"/>
+<g class="pop c3"><circle cx="-68" cy="238" r="9" fill="#3FA34D" stroke="#15233D" stroke-width="2"/><path d="M-72.5 238l3 3.2 6-6.4" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="-38" cy="240" r="15" fill="#C7B8E6" stroke="#15233D" stroke-width="2.5"/><circle cx="-34" cy="243" r="5.5" fill="#15233D" opacity=".18"/>
+<g class="pop c4"><circle cx="-26" cy="226" r="9" fill="#3FA34D" stroke="#15233D" stroke-width="2"/><path d="M-30.5 226l3 3.2 6-6.4" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+<path d="M12 136h48" stroke="#15233D" stroke-width="2" stroke-dasharray="4 5" stroke-linecap="round" opacity=".45"/>
+
 
 <!-- thought bubble -->
 <circle cx="166" cy="102" r="6" fill="#FFFFFF" stroke="#15233D" stroke-width="3"/>
